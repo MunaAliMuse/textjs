@@ -1,0 +1,5 @@
+CV Download – Muna Ali
+
+1. Copy "muna ali.pdf" (from your WhatsApp transfers or Desktop) into this folder.
+2. Rename it to:  cv.pdf
+3. Then "Download CV" on the portfolio (file:///C:/Users/hp/Desktop/muna%20ali.pdf) will work.
